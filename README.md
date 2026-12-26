@@ -94,14 +94,10 @@
 <br />
 <img src="./assets/cyber-divider.svg" width="100%" alt="divider" />
 
-<!-- NEON CONTRIBUTION SNAKE -->
-### `// 04. NEON_CONTRIBUTION_GRID`
+<!-- NEON COLIBRI CONTRIBUTION GRID -->
+### `// 04. NEON_COLIBRI_GRID`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GeimarAriasA/GeimarAriasA/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GeimarAriasA/GeimarAriasA/output/github-contribution-grid-snake.svg" />
-  <img alt="Cyberpunk Contribution Snake" src="https://raw.githubusercontent.com/GeimarAriasA/GeimarAriasA/output/github-contribution-grid-snake-dark.svg" />
-</picture>
+<img src="./assets/cyber-colibri-grid.svg" width="100%" alt="Cyberpunk Neon Colibri Contribution Grid" />
 
 <br />
 
